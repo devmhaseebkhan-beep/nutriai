@@ -1,0 +1,96 @@
+import type { BadgeDefinition, BadgeId, GamificationEventKind } from "@/types";
+
+export const BADGE_CATALOG: Record<BadgeId, BadgeDefinition> = {
+  pehla_qadam: {
+    id: "pehla_qadam",
+    emoji: "\u{1F331}",
+    nameEn: "Pehla Qadam",
+    nameUr: "پہلا قدم",
+    descriptionEn: "Logged your first food",
+    descriptionUr: "پہلا کھانا لاگ کیا",
+    points: 25,
+  },
+  hafte_ki_aag: {
+    id: "hafte_ki_aag",
+    emoji: "\u{1F525}",
+    nameEn: "Hafte Ki Aag",
+    nameUr: "ہفتے کی آگ",
+    descriptionEn: "7 day logging streak",
+    descriptionUr: "7 دن مسلسل لاگنگ",
+    points: 50,
+  },
+  teen_hafte: {
+    id: "teen_hafte",
+    emoji: "\u{1F4AA}",
+    nameEn: "Teen Hafte",
+    nameUr: "تین ہفتے",
+    descriptionEn: "21 day logging streak",
+    descriptionUr: "21 دن مسلسل لاگنگ",
+    points: 150,
+  },
+  target_pe: {
+    id: "target_pe",
+    emoji: "\u{1F3AF}",
+    nameEn: "Target Pe",
+    nameUr: "ہدف پر",
+    descriptionEn: "Hit calorie target 5 days in a row",
+    descriptionUr: "5 دن مسلسل ہدف پورا کیا",
+    points: 100,
+  },
+  active_banda: {
+    id: "active_banda",
+    emoji: "\u{1F3C3}",
+    nameEn: "Active Banda",
+    nameUr: "ایکٹیو بندہ",
+    descriptionEn: "Exercise 5 times in a week",
+    descriptionUr: "ہفتے میں 5 دفعہ ورزش",
+    points: 75,
+  },
+  pehla_kg: {
+    id: "pehla_kg",
+    emoji: "\u2696\uFE0F",
+    nameEn: "Pehla KG",
+    nameUr: "پہلا کلو",
+    descriptionEn: "Lose your first kilogram",
+    descriptionUr: "پہلا کلو وزن کم کیا",
+    points: 100,
+  },
+  paani_wala: {
+    id: "paani_wala",
+    emoji: "\u{1F4A7}",
+    nameEn: "Paani Wala",
+    nameUr: "پانی والا",
+    descriptionEn: "Log water 7 days straight",
+    descriptionUr: "7 دن مسلسل پانی لاگ کیا",
+    points: 50,
+  },
+  ramadan_warrior: {
+    id: "ramadan_warrior",
+    emoji: "\u{1F319}",
+    nameEn: "Ramadan Warrior",
+    nameUr: "رمضان واریر",
+    descriptionEn: "Used Ramadan mode",
+    descriptionUr: "رمضان موڈ استعمال کیا",
+    points: 100,
+  },
+};
+
+export const BADGE_ORDER: BadgeId[] = [
+  "pehla_qadam",
+  "hafte_ki_aag",
+  "teen_hafte",
+  "target_pe",
+  "active_banda",
+  "pehla_kg",
+  "paani_wala",
+  "ramadan_warrior",
+];
+
+export const POINT_VALUES: Record<GamificationEventKind, number> = {
+  food_log: 10,
+  exercise_log: 15,
+  weight_log: 5,
+  water_log: 2,
+  calorie_target_hit: 20,
+  streak_bonus: 50,
+};
